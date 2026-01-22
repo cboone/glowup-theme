@@ -1,0 +1,7 @@
+all: false
+mouse: true
+pager: true
+preserveNewLines: false
+showLineNumbers: false
+style: "glowup.json"
+width: 80
