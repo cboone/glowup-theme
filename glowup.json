@@ -1,0 +1,186 @@
+{
+  "block_quote": {
+    "color": "3",
+    "indent": 2,
+    "indent_token": "│ ",
+    "italic": true
+  },
+  "code": {
+    "color": "2"
+  },
+  "code_block": {
+    "chroma": {
+      "comment": {
+        "color": "8"
+      },
+      "comment_preproc": {
+        "color": "5"
+      },
+      "error": {
+        "background_color": "1",
+        "color": "7"
+      },
+      "generic_deleted": {
+        "color": "1"
+      },
+      "generic_emph": {
+        "color": "3",
+        "italic": true
+      },
+      "generic_inserted": {
+        "color": "2"
+      },
+      "generic_strong": {
+        "bold": true,
+        "color": "11"
+      },
+      "generic_subheading": {
+        "color": "4"
+      },
+      "keyword": {
+        "color": "5"
+      },
+      "keyword_namespace": {
+        "color": "5"
+      },
+      "keyword_reserved": {
+        "color": "5"
+      },
+      "keyword_type": {
+        "color": "6"
+      },
+      "literal": {},
+      "literal_date": {},
+      "literal_number": {
+        "color": "11"
+      },
+      "literal_string": {
+        "color": "2"
+      },
+      "literal_string_escape": {
+        "color": "5"
+      },
+      "name": {
+        "color": "6"
+      },
+      "name_attribute": {
+        "color": "2"
+      },
+      "name_builtin": {
+        "color": "6"
+      },
+      "name_class": {
+        "color": "6"
+      },
+      "name_constant": {
+        "color": "11"
+      },
+      "name_decorator": {
+        "color": "2"
+      },
+      "name_exception": {},
+      "name_function": {
+        "color": "4"
+      },
+      "name_other": {},
+      "name_tag": {
+        "color": "1"
+      },
+      "operator": {
+        "color": "14"
+      },
+      "punctuation": {},
+      "text": {}
+    },
+    "margin": 2
+  },
+  "definition_description": {
+    "block_prefix": "\n> "
+  },
+  "definition_list": {},
+  "definition_term": {},
+  "document": {
+    "block_prefix": "\n",
+    "block_suffix": "\n",
+    "margin": 2
+  },
+  "emph": {
+    "color": "3",
+    "italic": true
+  },
+  "enumeration": {
+    "block_prefix": ". ",
+    "color": "6"
+  },
+  "h1": {
+    "background_color": "4",
+    "bold": true,
+    "color": "0",
+    "prefix": " "
+  },
+  "h2": {
+    "prefix": "## "
+  },
+  "h3": {
+    "prefix": "### "
+  },
+  "h4": {
+    "prefix": "#### "
+  },
+  "h5": {
+    "prefix": "##### "
+  },
+  "h6": {
+    "prefix": "###### "
+  },
+  "heading": {
+    "block_suffix": "\n",
+    "bold": true,
+    "color": "4"
+  },
+  "hr": {
+    "color": "8",
+    "format": "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+  },
+  "html_block": {},
+  "html_span": {},
+  "image": {
+    "color": "6",
+    "underline": true
+  },
+  "image_text": {
+    "color": "5",
+    "format": "Image: {{.text}} ->"
+  },
+  "item": {
+    "block_prefix": "• "
+  },
+  "link": {
+    "color": "6",
+    "underline": true
+  },
+  "link_text": {
+    "color": "5"
+  },
+  "list": {
+    "level_indent": 2
+  },
+  "paragraph": {},
+  "strikethrough": {
+    "crossed_out": true
+  },
+  "strong": {
+    "bold": true,
+    "color": "11"
+  },
+  "table": {
+    "center_separator": "┼",
+    "column_separator": "│",
+    "row_separator": "─"
+  },
+  "task": {
+    "ticked": "[✓] ",
+    "unticked": "[ ] "
+  },
+  "text": {}
+}
